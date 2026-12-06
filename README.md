@@ -1,12 +1,10 @@
 # InterstellarPilot: Open Frontier
 
-**InterstellarPilot: Open Frontier** is an open-source project dedicated to preserving and modernizing [InterstellarPilot 2](https://store.steampowered.com/app/2199580/Interstellar_Pilot_2/), a beloved mobile game originally developed by Pixelfactor.
+**InterstellarPilot: Open Frontier** is an open-source project created to continue the [InterstellarPilot](https://store.steampowered.com/app/2199580/Interstellar_Pilot_2/) Series, a beloved set of mobile games originally developed by Pixelfactor.
 
-After being abandoned multiple times and now being removed from app stores for an extended period, the game is at risk of dying out again.
+After being abandoned multiple times and now being removed from app stores for an extended period, the series is at risk of dying out.
 
-This project aims to decompile, rebuild, and port the game to **Unity 6 with URP**, breathing new life into it for the community to modify, enhance, and enjoy for years to come.
-
-There are also long term future plans to overhaul the game with long requested features and abilities.
+This project is a **Unity 6 with URP** powered continuation of Interstellar Pilot, Originally started as just a IP2 continuation, and now a fully fledged standalone game, separate from anything IP has done in the past.
 
 This is the **actively developed** line of the project. If your device can run it, this is the branch to use.
 
@@ -53,38 +51,29 @@ You can support development of this project by funding me on [Ko-Fi](https://ko-
 To avoid needing to monetize the game directly, Any desire from the community to support me in development of this project can be done there!
 Depending on how much support i get, i will start releasing development builds of the game for people to try out and updates about things as i work on them, just to reward those who sink their own hard earned cash into helping support me while i develop this.
 
-CREDIT
-------------------------------------------------------------
-Original game by **Pixelfactor Ltd.** Interstellar Pilot 2 is available on [Steam](https://store.steampowered.com/app/2199580/Interstellar_Pilot_2/).
-
 LICENSING & CONTRIBUTING
 ------------------------------------------------------------
-**The code is AGPL-3.0. The name is not.**
+**The source is available for review and contribution; it is not open-source software.**
 
-Anyone may use, modify and redistribute this project under the
-[AGPL-3.0](LICENSE), provided they publish their source and keep the copyright
-notices. The name, logo, app icon and store presence are **not** licensed
-([TRADEMARK_POLICY.md](TRADEMARK_POLICY.md)): fork freely, build it under your
-own branding, and don't ship your version as "Open Frontier".
+This project uses a custom source-available license, provided in
+[`LICENSE`](LICENSE). You may view the source and contribute changes through
+the project’s approved contribution process. You may not use, redistribute,
+publish, or maintain a separate fork or derivative version unless the license
+expressly permits it.
 
-GitHub lets anyone fork a public repo and the AGPL grants it outright, so that
-isn't ours to refuse. What we do ask is that changes come back here. This game
-nearly died once; the knowledge that keeps it alive only helps if it stays in
-one place.
+The project is intended to have one maintained home: this repository.
+Contributions and modifications must be submitted to this project for review
+and, if accepted, incorporated here. A public GitHub fork is not permission to
+develop or distribute a separate version. Please contribute through a pull
+request or by being onboarded to work directly in the repository; see
+[`CONTRIBUTING.md`](CONTRIBUTING.md).
 
-A fork fixes nothing for players of this build — a pull request lands in the
-one they download.
+The project name, logo, app icon, and other branding are not licensed for
+separate use. See [`TRADEMARK_POLICY.md`](TRADEMARK_POLICY.md).
 
-Forking anyway? Rebrand it: build name, launcher icon, store listing, your own
-Discord application, and the in-game support email, which must point at you and
-not us. The file-by-file checklist is in
-[TRADEMARK_POLICY.md](TRADEMARK_POLICY.md). Renaming the internal namespaces is
-not required, and at ~2,100 files it breaks prefab and save references if done
-carelessly.
+Before contributing, read [`CLA.md`](CLA.md). It explains the rights you grant
+for your contributions. The CLA does not replace the project license or grant
+permission to make a separate version.
 
-Contributions are welcome — by pull request, or by being onboarded to work
-directly in the repository, which is what we'd rather you did. See
-[CONTRIBUTING.md](CONTRIBUTING.md). Note [`CLA.md`](CLA.md): the
-Linux Foundation's Individual CLA, adopted here with the granting party changed
-to this project, so contributions stay licensable by us and can't be pulled out
-from under it.
+Third-party code, assets, and other materials may have separate terms. Their
+applicable notices and licenses must be followed.
